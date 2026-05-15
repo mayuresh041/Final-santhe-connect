@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gcm_defaultSenderId" translatable="false">1034821928505</string>
+    <string name="google_api_key" translatable="false">AIzaSyCaz5py-TDswc21_mu23o2bJNdP1MErYtU</string>
+    <string name="google_app_id" translatable="false">1:1034821928505:android:93e849127dce6289e7afe8</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyCaz5py-TDswc21_mu23o2bJNdP1MErYtU</string>
+    <string name="google_storage_bucket" translatable="false">santhe-connect-90cdc.firebasestorage.app</string>
+    <string name="project_id" translatable="false">santhe-connect-90cdc</string>
+</resources>
